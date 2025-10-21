@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body class="lightMode_body">
+    <header class="lightMode_header">
+        <h1>CALCULADORA</h1>
+        <div>
+            <span class="material-symbols-outlined" id="light" onclick="ligthMode()">light_mode</span>
+            <span class="material-symbols-outlined" id="dark" onclick="darkMode()">dark_mode</span>
+        </div>
+    </header>
+    <main>
+        <label for="n1">Primeiro Numero:</label>
+        <input type="number" name="" id="n1">
+
+        <select name="" id="op">
+            <option value="0" selected disabled hidden>Operação</option>
+            <option value="1">Soma</option>
+            <option value="2">Subtração</option>
+            <option value="3">Multiplicação</option>
+            <option value="4">Divisão</option>
+            <option value="5">Binário</option>
+            <option value="6">Potencia</option>
+        </select>
+
+        <label for="n2">Segundo Numero</label>
+        <input type="number" name="" id="n2">
+
+        <button onclick="calcular()">Calcular</button>
+
+        <div id="resultado">
+
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
